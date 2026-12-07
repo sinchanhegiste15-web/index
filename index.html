@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sinchan Hegiste — Video Editor and Content Creator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* VOICE: bright, friendly, professional — a creator's personal studio page
+   IDEA: the phone screen where the work lives — a reel playing, captions typing, likes ticking
+   PICTURE: a large phone mock in the hero playing a reel, with floating stat and skill badges
+   COLOUR and TYPE: airy white and mist, navy ink, coral #ff5a5f accent with indigo support; Plus Jakarta Sans
+   LAYOUT: white nav, hero split with stats strip, then card sections; experience as a timeline */
+:root{color-scheme:light;--bg:#f5f6fa;--card:#fff;--ink:#141b34;--mute:#5c6582;--line:#e4e7f0;--co:#ff5a5f;--co2:#ff8a65;--in:#4f5bd5;--soft:#fff0ef}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.025em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,46px)}
+a{color:inherit}
+.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mute);max-width:60ch;font-size:17px}
+.kick{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13.5px;color:var(--co);background:var(--soft);padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.kick::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.hl{color:var(--co)}
+:focus-visible{outline:3px solid var(--in);outline-offset:3px;border-radius:8px}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:90px}
+html.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+html.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}html.js .rv{opacity:1;transform:none}.shot:first-child{opacity:1}}
+</style>
+</head>
+<body>
+
+<style>
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--co),var(--co2),var(--in));z-index:20}
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:box-shadow .4s,border-color .4s}
+.nav.solid{border-color:var(--line);box-shadow:0 8px 30px -18px rgba(20,27,52,.25)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:14px max(5vw,18px)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;text-decoration:none}
+.logo{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--ink);color:#fff;font-size:16px;position:relative;transition:transform .5s}
+.logo::after{content:"";position:absolute;right:-3px;top:-3px;width:12px;height:12px;border-radius:50%;background:var(--co);border:2px solid #fff}
+.brand:hover .logo{transform:rotate(-10deg)}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:2px}
+.links a{position:relative;text-decoration:none;padding:10px 14px;font-weight:600;font-size:15px;color:#2b3350}
+.links a:not(.cbtn)::after{content:"";position:absolute;left:14px;right:14px;bottom:6px;height:2px;border-radius:2px;background:var(--co);transform:scaleX(0);transition:transform .3s}
+.links a:not(.cbtn):hover::after{transform:scaleX(1)}
+.cbtn{background:var(--co);color:#fff!important;border-radius:10px;margin-left:8px;transition:transform .3s,box-shadow .3s}
+.cbtn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(255,90,95,.75)}
+</style>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<nav class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="#top"><span class="logo">SH</span>Sinchan</a>
+  <div class="links"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#work">Portfolio</a><a class="cbtn" href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;isolation:isolate;padding-top:clamp(44px,6vw,88px)}
+.blob{position:absolute;z-index:-1;border-radius:50%;filter:blur(70px);opacity:.75;animation:float 16s ease-in-out infinite alternate}
+.b1{width:440px;height:440px;background:#ffe1de;top:-100px;left:-140px}
+.b2{width:400px;height:400px;background:#e2e5ff;top:20%;right:-100px;animation-delay:-6s}
+.b3{width:280px;height:280px;background:#ffeedd;bottom:-60px;left:40%;animation-delay:-11s}
+@keyframes float{to{transform:translate3d(40px,30px,0) scale(1.1)}}
+.hg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(42px,6vw,74px)}
+.line{display:block;overflow:hidden;padding-bottom:.06em}
+.line span{display:block;animation:up 1s cubic-bezier(.2,.7,.1,1) both;animation-delay:var(--d)}
+@keyframes up{from{transform:translateY(105%)}}
+.fade{animation:fade .9s both;animation-delay:var(--d)}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}}
+.role{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:clamp(18px,2vw,22px);font-weight:700}
+.role b{color:var(--co);border-right:2px solid var(--co);padding-right:4px;white-space:nowrap;animation:caret .8s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.hero .lead{margin:14px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:12px;font-weight:700;text-decoration:none;border:1.5px solid var(--line);background:#fff;transition:transform .3s,box-shadow .3s,border-color .3s}
+.btn:hover{transform:translateY(-2px);border-color:#cdd2e0;box-shadow:0 12px 26px -14px rgba(20,27,52,.35)}
+.btn.p{background:var(--co);border-color:var(--co);color:#fff}
+.btn.p:hover{box-shadow:0 14px 30px -12px rgba(255,90,95,.7)}
+.arr{transition:transform .3s}.btn:hover .arr{transform:translateX(4px)}
+.stats{margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border-radius:18px;box-shadow:0 20px 50px -30px rgba(20,27,52,.3);overflow:hidden}
+.st{padding:20px 14px;text-align:center}
+.st+.st{border-left:1px solid var(--line)}
+.st b{display:block;font-size:clamp(26px,3vw,34px);font-weight:800}
+.st>span{font-size:14px;color:var(--mute)}
+.pw{position:relative;display:grid;place-items:center;padding:20px 0}
+.phone{position:relative;width:min(300px,78vw);aspect-ratio:9/18.5;border-radius:42px;background:#0f1324;padding:10px;box-shadow:0 50px 90px -40px rgba(20,27,52,.6),0 0 0 2px #2a2f45 inset;transform:rotate(3deg);animation:tilt 8s ease-in-out infinite alternate}
+@keyframes tilt{to{transform:rotate(-2deg) translateY(-8px)}}
+.scr{position:relative;height:100%;border-radius:33px;overflow:hidden;background:#000}
+.shot{position:absolute;inset:0;opacity:0;animation:shots 12s infinite}
+.shot:nth-child(1){background:radial-gradient(70% 50% at 30% 35%,#ff8a65,transparent 65%),radial-gradient(60% 50% at 80% 80%,#4f5bd5,transparent 70%),#2b1030}
+.shot:nth-child(2){background:radial-gradient(70% 50% at 70% 30%,#5ec8ff,transparent 65%),radial-gradient(60% 50% at 20% 80%,#ff5a5f,transparent 70%),#0d1a33;animation-delay:4s}
+.shot:nth-child(3){background:radial-gradient(70% 50% at 50% 45%,#ffd166,transparent 65%),radial-gradient(60% 50% at 30% 85%,#7c5cff,transparent 70%),#22132e;animation-delay:8s}
+@keyframes shots{0%{opacity:0;transform:scale(1.15)}6%{opacity:1}33%{opacity:1}39%{opacity:0;transform:scale(1)}100%{opacity:0}}
+.notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:84px;height:22px;border-radius:12px;background:#0f1324;z-index:2}
+.rbar{position:absolute;top:42px;left:16px;right:16px;display:flex;gap:4px;z-index:2}
+.rbar i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden;position:relative}
+.rbar i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:0;animation:fill 12s linear infinite;animation-delay:var(--o)}
+@keyframes fill{0%{transform:scaleX(0)}33%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+.side{position:absolute;right:12px;bottom:110px;display:grid;gap:16px;z-index:2;color:#fff;text-align:center;font-size:11.5px;font-weight:700}
+.side span{display:grid;justify-items:center;gap:3px}
+.side svg{width:26px;height:26px;fill:#fff}
+.heart{animation:beat 2s ease-in-out infinite}
+@keyframes beat{10%{transform:scale(1.25);fill:var(--co)}20%{transform:scale(1)}}
+.capt{position:absolute;left:14px;right:60px;bottom:24px;z-index:2;color:#fff;font-size:13px}
+.capt b{display:block;font-size:14px;margin-bottom:4px}
+.txt{display:inline-block;background:rgba(255,255,255,.92);color:#141b34;font-weight:800;font-size:15px;padding:6px 10px;border-radius:8px;position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);z-index:2;white-space:nowrap;animation:pop 4s infinite}
+@keyframes pop{0%,8%{transform:translate(-50%,-50%) scale(.5);opacity:0}15%{transform:translate(-50%,-50%) scale(1.08);opacity:1}22%,82%{transform:translate(-50%,-50%) scale(1);opacity:1}92%,100%{opacity:0}}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);padding:10px 14px;border-radius:14px;box-shadow:0 16px 34px -16px rgba(20,27,52,.4);font-size:14px;font-weight:700;white-space:nowrap;animation:bob 5s ease-in-out infinite;z-index:3}
+.chip i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--soft);color:var(--co);font-style:normal}
+.chip small{display:block;font-weight:500;color:var(--mute);font-size:12.5px}
+.k1{top:12%;left:-6%}.k2{bottom:26%;right:-8%;animation-delay:-2.5s}.k2 i{background:#eceeff;color:var(--in)}.k3{bottom:4%;left:0;animation-delay:-1.2s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media(max-width:900px){.hg{grid-template-columns:1fr}.k1{left:2%}.k2{right:2%}}
+@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}.st:nth-child(3){border-left:0}.st:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:480px){.chip{transform:scale(.9)}}
+</style>
+<header class="hero band" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap hg">
+    <div>
+      <h1><span class="line"><span style="--d:.05s">Hi, I'm</span></span><span class="line"><span style="--d:.18s">Sinchan Hegiste</span></span></h1>
+      <div class="role fade" style="--d:.45s">I'm a <b id="typer">Video Editor</b></div>
+      <p class="lead fade" style="--d:.55s">I'm a freelance video editor with a year of experience editing reels that stop the scroll. I also write content that people actually read. I've worked across social media marketing, campaign storytelling and content planning, and I bring that brand thinking into every edit.</p>
+      <div class="cta fade" style="--d:.7s"><a class="btn p" href="#contact">Let's talk <span class="arr">→</span></a><a class="btn" href="#work">See my reels</a></div>
+      <div class="stats fade" style="--d:.85s">
+        <div class="st"><b><span data-n="1">0</span>+ Yr</b><span>Freelance video editing</span></div>
+        <div class="st"><b><span data-n="6">0</span></b><span>Featured reels</span></div>
+        <div class="st"><b><span data-n="2">0</span></b><span>Industry roles</span></div>
+        <div class="st"><b>BCA</b><span>SNDT University, 2026</span></div>
+      </div>
+    </div>
+    <div class="pw fade" style="--d:.3s" role="img" aria-label="A phone playing an edited reel, with likes and a caption">
+      <div class="phone"><div class="scr">
+        <div class="shot"></div><div class="shot"></div><div class="shot"></div>
+        <div class="notch"></div>
+        <div class="rbar"><i style="--o:0s"></i><i style="--o:4s"></i><i style="--o:8s"></i></div>
+        <div class="txt">Wait for it…</div>
+        <div class="side">
+          <span><svg class="heart" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8 3.4 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.6 0 6 3.5 4.5 7.2C19.5 16.4 12 21 12 21z"/></svg>Like</span>
+          <span><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4z"/></svg>Chat</span>
+          <span><svg viewBox="0 0 24 24"><path d="M3 11 21 3l-8 18-2-8z"/></svg>Share</span>
+        </div>
+        <div class="capt"><b>@editsby_sin</b>Cut, synced and captioned</div>
+      </div></div>
+      <div class="chip k1"><i>▶</i><div>Reels editor<small>Instagram and YouTube</small></div></div>
+      <div class="chip k2"><i>✎</i><div>Content writer<small>Brand and campaign stories</small></div></div>
+      <div class="chip k3"><i>✓</i><div>Content calendars<small>Planned and on time</small></div></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.mq{background:var(--ink);overflow:hidden;padding:16px 0;transform:rotate(-1.2deg);margin:0 -10px}
+.mq-in{display:flex;width:max-content;animation:mq 32s linear infinite}
+.mq span{color:#fff;font-weight:700;font-size:clamp(17px,2vw,22px);padding:0 22px;display:flex;align-items:center;gap:44px;white-space:nowrap}
+.mq span::after{content:"✦";color:var(--co)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="mq-in" id="mq"></div></div>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.ab p{font-size:17px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:600;transition:border-color .3s,color .3s,transform .3s}
+.tags span:hover{border-color:var(--co);color:var(--co);transform:translateY(-2px)}
+.edu{background:#fff;border-radius:22px;padding:28px;box-shadow:0 24px 60px -36px rgba(20,27,52,.35)}
+.edu h3{font-size:20px;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.edu h3 i{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#eceeff;color:var(--in);font-style:normal}
+.ed{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.ed:first-of-type{border-top:0}
+.ed em{grid-row:1/3;font-style:normal;font-weight:800;color:var(--co);font-size:15px;min-width:44px}
+.ed b{font-size:16px}.ed span{color:var(--mute);font-size:14.5px}
+@media(max-width:820px){.ab{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap ab">
+  <div class="rv">
+    <span class="kick">About me</span>
+    <h2>Editing with a <span class="hl">content writer's</span> eye</h2>
+    <p>I started out in social media marketing and content writing: researching audiences, shaping brand messages with design and marketing teams, and keeping content calendars running on time.</p>
+    <p>For the past year I've also worked as a freelance video editor, and I put that same thinking into every edit. I cut reels with a clear hook, tight pacing and captions that carry the message, so every post does a job for the brand behind it.</p>
+    <div class="tags"><span>Reels editing</span><span>Social media marketing</span><span>Content writing</span><span>Research</span><span>Content calendars</span><span>Influencer collaborations</span></div>
+  </div>
+  <div class="edu rv" style="--d:.12s">
+    <h3><i>✦</i>Education</h3>
+    <div class="ed"><em>2026</em><b>Bachelor of Computer Applications (BCA)</b><span>SNDT University</span></div>
+    <div class="ed"><em>2023</em><b>HSC, Science</b><span>GMS Holy Family</span></div>
+    <div class="ed"><em>2021</em><b>SSC</b><span>Surajba Vidya Mandir</span></div>
+  </div>
+</div></section>
+
+<style>
+#services{background:#fff}
+.head{text-align:center;max-width:680px;margin:0 auto 48px}
+.head .lead{margin:14px auto 0}
+.sv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.svc{position:relative;padding:28px 24px;border-radius:20px;background:var(--bg);border:1px solid transparent;overflow:hidden;transition:transform .4s,box-shadow .4s,background .4s,border-color .4s}
+.svc::before{content:"";position:absolute;inset:auto -40% -60% auto;width:200px;height:200px;border-radius:50%;background:var(--soft);transform:scale(0);transition:transform .6s}
+.svc:hover{transform:translateY(-8px);background:#fff;border-color:var(--line);box-shadow:0 30px 60px -30px rgba(255,90,95,.4)}
+.svc:hover::before{transform:scale(1)}
+.svc>*{position:relative}
+.ic{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;background:#fff;margin-bottom:20px;transition:background .4s,transform .5s}
+.svc:hover .ic{background:var(--co);transform:rotate(-8deg)}
+.ic svg{width:26px;height:26px;stroke:var(--co);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .4s}
+.svc:hover .ic svg{stroke:#fff}
+.svc h3{font-size:19px;margin-bottom:8px}
+.svc p{color:var(--mute);margin:0;font-size:15px}
+@media(max-width:980px){.sv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.sv{grid-template-columns:1fr}}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <div class="head rv"><span class="kick">Services</span><h2>What I can do for you</h2><p class="lead">From the first idea to the posted reel, I can handle the content and the edit, or slot into your team for either one.</p></div>
+  <div class="sv">
+    <div class="svc rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="m10.5 9 4 3-4 3z"/></svg></div><h3>Reels editing</h3><p>Short-form edits with a strong hook, smooth transitions, music and captions.</p></div>
+    <div class="svc rv" style="--d:.08s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div><h3>Content writing</h3><p>Researched, audience-focused copy and campaign stories that move people.</p></div>
+    <div class="svc rv" style="--d:.16s"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14h3"/></svg></div><h3>Content planning</h3><p>Monthly content calendars that keep posting timely and consistent.</p></div>
+    <div class="svc rv" style="--d:.24s"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div><h3>Creator collaborations</h3><p>Influencer partnerships and user-generated content campaigns.</p></div>
+  </div>
+</div></section>
+
+<style>
+.xp{position:relative;max-width:900px;margin:0 auto}
+.xp::before{content:"";position:absolute;left:23px;top:10px;bottom:10px;width:3px;border-radius:3px;background:var(--line)}
+.xp i.bar{position:absolute;left:23px;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(var(--co),var(--in));transform-origin:top;transform:scaleY(0);transition:transform 1.6s cubic-bezier(.2,.7,.2,1) .2s}
+.xp.in i.bar{transform:none}
+.job{position:relative;padding-left:72px;margin-bottom:26px}
+.job:last-child{margin-bottom:0}
+.pin{position:absolute;left:0;top:18px;width:49px;height:49px;border-radius:50%;background:#fff;border:3px solid var(--co);display:grid;place-items:center;font-weight:800;color:var(--co);box-shadow:0 10px 24px -12px rgba(255,90,95,.6)}
+.jc{background:#fff;border-radius:20px;padding:26px 28px;box-shadow:0 24px 60px -40px rgba(20,27,52,.4);transition:transform .4s,box-shadow .4s}
+.jc:hover{transform:translateX(6px);box-shadow:0 30px 60px -34px rgba(20,27,52,.45)}
+.jt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline;margin-bottom:12px}
+.jt h3{font-size:21px}.jt h3 span{color:var(--co)}
+.date{font-size:14px;font-weight:600;color:var(--mute);white-space:nowrap;background:var(--bg);padding:4px 12px;border-radius:999px}
+.wl{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:10px 18px;min-height:44px;border-radius:10px;background:var(--co);color:#fff;font-weight:700;font-size:14.5px;text-decoration:none;transition:transform .3s,box-shadow .3s}.wl:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(255,90,95,.7)}.wl:hover .arr{transform:translateX(4px)}
+.jc ul{margin:0;padding:0;list-style:none}
+.jc li{position:relative;padding:5px 0 5px 26px;color:#3b4462}
+.jc li::before{content:"✓";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--soft);color:var(--co);font-size:11px;font-weight:800;display:grid;place-items:center}
+@media(max-width:520px){.job{padding-left:0}.pin,.xp::before,.xp i.bar{display:none}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <div class="head rv"><span class="kick">Experience</span><h2>Where I've worked</h2></div>
+  <div class="xp" id="xp"><i class="bar"></i>
+    <div class="job rv"><div class="pin">▶</div><div class="jc">
+      <div class="jt"><h3>Freelance Video Editor · <span>Self-employed</span></h3><span class="date">1 year</span></div>
+      <ul><li>Edit short-form reels for Instagram and YouTube, from raw footage to final export.</li><li>Build each edit around a strong hook, tight pacing, transitions, music and captions.</li><li>Work to client briefs and deliver revisions on time.</li></ul>
+      <a class="wl" href="#work">See my work <span class="arr">→</span></a>
+    </div></div>
+    <div class="job rv" style="--d:.1s"><div class="pin">K</div><div class="jc">
+      <div class="jt"><h3>Content Writer · <span>Ketto Fundraising</span></h3><span class="date">Apr 2025 – Jun 2025</span></div>
+      <ul><li>Developed impactful fundraising campaign stories to inspire donor engagement.</li><li>Researched each campaign to produce accurate, relevant, audience-focused material.</li></ul>
+    </div></div>
+    <div class="job rv" style="--d:.2s"><div class="pin">N</div><div class="jc">
+      <div class="jt"><h3>Social Media and Content Writer · <span>Neo Narratives</span></h3><span class="date">May 2024 – Jul 2024</span></div>
+      <ul><li>Handled social media marketing and content writing.</li><li>Worked with the design and marketing teams to build cohesive brand messaging.</li><li>Planned, maintained and updated a monthly content calendar for timely, consistent posting.</li><li>Managed influencer collaborations and user-generated content initiatives.</li><li>Researched topics to produce accurate, audience-focused material.</li></ul>
+    </div></div>
+  </div>
+</div></section>
+
+<style>
+#work{background:#fff}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;perspective:1200px}
+.reel{--rx:0deg;--ry:0deg;display:block;text-decoration:none;border-radius:22px;background:#fff;border:1px solid var(--line);padding:10px;box-shadow:0 20px 50px -36px rgba(20,27,52,.4)}
+html.js .reel.rv.in,html:not(.js) .reel{transform:rotateX(var(--rx)) rotateY(var(--ry));transition:opacity .8s var(--d,0s),transform .5s ease-out,box-shadow .4s,border-color .4s}
+.reel:hover{border-color:#ffc9c6;box-shadow:0 34px 70px -34px rgba(255,90,95,.5)}
+.frame{position:relative;aspect-ratio:4/5;border-radius:15px;overflow:hidden;display:grid;place-items:center}
+.bgf{position:absolute;inset:-10%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.reel:hover .bgf{transform:scale(1.12) rotate(2deg)}
+.play{position:relative;width:70px;height:70px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.92);box-shadow:0 14px 30px -12px rgba(20,27,52,.5);transition:transform .4s,background .4s}
+.play::before{content:"";margin-left:5px;border:10px solid transparent;border-left:16px solid var(--co);border-right:0;transition:border-color .4s}
+.play::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid rgba(255,255,255,.9);animation:ring 2.4s infinite}
+@keyframes ring{to{transform:scale(1.6);opacity:0}}
+.reel:hover .play{transform:scale(1.1);background:var(--co)}
+.reel:hover .play::before{border-left-color:#fff}
+.meta{display:flex;justify-content:space-between;align-items:center;padding:14px 8px 6px}
+.meta b{font-size:17px}.meta small{display:block;color:var(--mute);font-size:13px}
+.go{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--co);font-weight:800;transition:transform .4s,background .4s,color .4s}
+.reel:hover .go{background:var(--co);color:#fff;transform:rotate(-45deg)}
+.igb{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:26px 30px;border-radius:20px;background:linear-gradient(120deg,var(--soft),#eef0ff)}
+.igb p{margin:0;font-size:17px;font-weight:600}.igb p span{color:var(--co)}
+@media(max-width:900px){.reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.reels{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <div class="head rv"><span class="kick">Portfolio</span><h2>Recent reels</h2><p class="lead">A selection of my edits. Each one opens on Instagram, where it plays in full with sound.</p></div>
+  <div class="reels" id="reels"></div>
+  <div class="igb rv"><p>See all my edits on Instagram: <span>@editsby_sin</span></p><a class="btn p" href="https://www.instagram.com/editsby_sin/">Follow on Instagram <span class="arr">→</span></a></div>
+</div></section>
+
+<style>
+.ctc{position:relative;overflow:hidden;isolation:isolate;background:var(--ink);color:#fff;border-radius:30px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.ctc::before,.ctc::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(50px)}
+.ctc::before{width:380px;height:380px;right:-120px;top:-160px;background:rgba(255,90,95,.45);animation:float 12s ease-in-out infinite alternate}
+.ctc::after{width:280px;height:280px;left:-100px;bottom:-140px;background:rgba(79,91,213,.5);animation:float 10s ease-in-out infinite alternate-reverse}
+.ctc h2{font-size:clamp(32px,4.6vw,54px)}
+.ctc .lead{color:rgba(255,255,255,.78);margin:16px 0 0}
+.cl{display:grid;gap:12px}
+.ci{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px);transition:background .3s,transform .3s}
+.ci:hover{background:rgba(255,255,255,.14);transform:translateX(4px)}
+.ci small{display:block;font-size:13px;opacity:.75}
+.ci a.v{font-weight:700;font-size:17px;text-decoration:none;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--co);color:#fff;font:700 14px "Plus Jakarta Sans",sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;transition:transform .3s}
+.copy:hover{transform:translateY(-2px)}
+footer{padding:26px max(5vw,18px) 34px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:var(--mute);font-size:14px}
+footer a{text-decoration:none}footer a:hover{color:var(--co)}
+@media(max-width:860px){.ctc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <div class="ctc rv">
+    <div><h2>Got a brand story to tell? Let's make it scroll-stopping.</h2><p class="lead">I'm open to video editing, social media and content roles. Send me a message and I'll get back to you.</p></div>
+    <div class="cl">
+      <div class="ci"><div><small>Email</small><a class="v" href="mailto:sinchanhegiste15@gmail.com">sinchanhegiste15@gmail.com</a></div><button class="copy" data-v="sinchanhegiste15@gmail.com">Copy</button></div>
+      <div class="ci"><div><small>Phone</small><a class="v" href="tel:+917738206961">+91 77382 06961</a></div><button class="copy" data-v="+91 77382 06961">Copy</button></div>
+      <div class="ci"><div><small>Instagram</small><a class="v" href="https://www.instagram.com/editsby_sin/">@editsby_sin</a></div><a class="copy" href="https://www.instagram.com/editsby_sin/">Open</a></div>
+    </div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Sinchan Hegiste · Video Editor and Content Creator</span><a href="#top">Back to top ↑</a></div></footer>
+
+<script>
+{
+  const reels=["DgXGjUTgXYL","DgOzoF6tSJJ","DgKM81DAyLO","DgFFgwYgbe1","Df_VdY4tu9l","Df39JupAHJo"];
+  const looks=[["#ffb4a8","#fff1ee","#ff8a65"],["#b8c0ff","#eef0ff","#8b95f0"],["#ffd8a8","#fff7ea","#ff9aa2"],["#a8e6ff","#eefaff","#9aa8ff"],["#ffc2d4","#fff0f5","#ff8a65"],["#c9b8ff","#f4f0ff","#7fd3ff"]];
+  document.getElementById('reels').innerHTML=reels.map((id,i)=>{
+    const [a,b,c]=looks[i];
+    return `<a class="reel rv" style="--d:${(i%3)*.1}s" href="https://www.instagram.com/reel/${id}/" aria-label="Watch reel ${i+1} on Instagram">
+      <div class="frame"><div class="bgf" style="background:radial-gradient(60% 55% at ${25+i*10}% 30%,${a},transparent 70%),radial-gradient(50% 50% at 80% 85%,${c},transparent 70%),${b}"></div><div class="play"></div></div>
+      <div class="meta"><div><b>Reel ${i+1}</b><small>Instagram Reel</small></div><span class="go">→</span></div></a>`;
+  }).join('');
+  const words=["Freelance video editor","Reels editing","Social media marketing","Content writing","Storytelling","Captions","Content calendars","Brand messaging","Influencer collaborations","Research"];
+  const row=words.map(w=>`<span>${w}</span>`).join('');
+  document.getElementById('mq').innerHTML=row+row;
+
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function count(n){const to=+n.dataset.n;if(reduce){n.textContent=to;return}const t0=performance.now();
+    const f=t=>{const p=Math.min(1,(t-t0)/1500);n.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+  setTimeout(()=>document.querySelectorAll('[data-n]').forEach(count),900);
+
+  const typer=document.getElementById('typer');
+  const roles=["Video Editor","Content Writer","Social Media Creator"];
+  if(!reduce){let r=0,c=roles[0].length,del=true;
+    setTimeout(function tick(){const w=roles[r];
+      if(del){c--;if(c<=0){del=false;r=(r+1)%roles.length}}
+      else{c++;if(c>=roles[r].length){del=true;typer.textContent=roles[r];return setTimeout(tick,1900)}}
+      typer.textContent=roles[r].slice(0,c)||'​';setTimeout(tick,del?45:80)},2400);}
+
+  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}},{threshold:.15,rootMargin:"0px 0px -40px 0px"});
+  document.querySelectorAll('.rv,#xp').forEach(el=>io.observe(el));
+
+  const nav=document.getElementById('nav'),prog=document.getElementById('prog');
+  const onScroll=()=>{const h=document.documentElement;prog.style.transform=`scaleX(${h.scrollTop/((h.scrollHeight-h.clientHeight)||1)})`;nav.classList.toggle('solid',h.scrollTop>20)};
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  if(!reduce&&matchMedia('(hover:hover)').matches){
+    document.addEventListener('pointermove',e=>{const r=e.target.closest&&e.target.closest('.reel');if(!r)return;const b=r.getBoundingClientRect();
+      r.style.setProperty('--ry',`${((e.clientX-b.left)/b.width-.5)*10}deg`);r.style.setProperty('--rx',`${-((e.clientY-b.top)/b.height-.5)*10}deg`)});
+    document.addEventListener('pointerout',e=>{const r=e.target.closest&&e.target.closest('.reel');if(r&&!r.contains(e.relatedTarget)){r.style.setProperty('--rx','0deg');r.style.setProperty('--ry','0deg')}});
+  }
+  for(const b of document.querySelectorAll('button.copy')){
+    b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.v);b.textContent='Copied ✓'}catch(e){b.textContent='Select to copy'}setTimeout(()=>b.textContent=t,1800)});
+  }
+}
+</script>
+</body>
+</html>
